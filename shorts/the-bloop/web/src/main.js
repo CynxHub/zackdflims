@@ -56,31 +56,15 @@ window.renderAt = (t) => {
   overlay.frame(t);
   const i = shotIndexAt(t);
   const def = shots[i];
-  // transitions: the incoming shot mixes with the previous one for transIn.dur seconds
-  let a, b = null, mix = null;
   const tr = def.transIn;
+  const over = { time: t };
+  if (t >= TL.CUT) over.fade = 1;      // the cut to black
   if (i > 0 && tr && t < def.start + tr.dur) {
-    const k = (t - def.start) / tr.dur;
-    // the outgoing shot keeps running past its end
-    const outFx = runShot(i - 1, t);
-    a = outFx;
-    mix = { k, type: tr.type, dir: tr.dir };
-    const fxA = a.fx;
-    const inc = { scene: null };
-    // render A now, B inside post (so each shot's water uniforms are set right before it renders)
-    post.render(a, { scene: { isScene: true }, camera: null }, mix, {
-      ...fxA,
-      beforeB: () => { const r = runShot(i, t); inc.scene = r.scene; inc.camera = r.camera; inc.fx = r.fx; },
-      _lazyB: inc,
-    });
-    overlay.finish(t);
-    return i;
-  }
-  a = runShot(i, t);
-  if (t >= TL.CUT) {                 // the cut to black
-    post.render(a, null, null, { ...a.fx, fade: 1 });
+    // the outgoing shot keeps running past its end while the incoming one mixes in
+    const a = runShot(i - 1, t);
+    post.render(a, () => runShot(i, t), { k: (t - def.start) / tr.dur, type: tr.type, dir: tr.dir }, over);
   } else {
-    post.render(a, null, null, { ...a.fx, time: t });
+    post.render(runShot(i, t), null, null, over);
   }
   overlay.finish(t);
   return i;

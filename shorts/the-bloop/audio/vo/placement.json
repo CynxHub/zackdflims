@@ -1,0 +1,46 @@
+{
+ "lines": [
+  {
+   "id": "s1",
+   "audio": "audio/vo/lines/s1.wav",
+   "at": 0.755,
+   "duration": 6.72
+  },
+  {
+   "id": "s2",
+   "audio": "audio/vo/lines/s2.wav",
+   "at": 6.666,
+   "duration": 6.495
+  },
+  {
+   "id": "s3",
+   "audio": "audio/vo/lines/s3.wav",
+   "at": 12.486,
+   "duration": 6.495
+  },
+  {
+   "id": "s4",
+   "audio": "audio/vo/lines/s4.wav",
+   "at": 18.173,
+   "duration": 7.795
+  },
+  {
+   "id": "s5",
+   "audio": "audio/vo/lines/s5.wav",
+   "at": 28.413,
+   "duration": 9.42
+  }
+ ],
+ "bloop": {
+  "s": 25.783,
+  "e": 28.583,
+  "src": [
+   1.95,
+   4.75
+  ],
+  "peak": 26.983
+ },
+ "cut": 37.483,
+ "duration": 37.983,
+ "provisional": false
+}

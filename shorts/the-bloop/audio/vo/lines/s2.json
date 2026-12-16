@@ -1,0 +1,105 @@
+{
+ "audio": "audio/vo/lines/s2.wav",
+ "duration": 6.495,
+ "lead": 0.42,
+ "engine": "Kokoro-82M v1.0 (timestamped ONNX), voice blend am_michael 0.55, am_fenrir 0.45",
+ "speed": 1.2,
+ "words": [
+  {
+   "w": "The",
+   "s": 0.42,
+   "e": 0.495,
+   "ph": "\u00f0\u0259"
+  },
+  {
+   "w": "sound",
+   "s": 0.57,
+   "e": 0.895,
+   "ph": "s\u02c8a\u028and"
+  },
+  {
+   "w": "was",
+   "s": 0.92,
+   "e": 0.995,
+   "ph": "w\u028cz"
+  },
+  {
+   "w": "so",
+   "s": 1.07,
+   "e": 1.237,
+   "ph": "s\u02cco\u028a"
+  },
+  {
+   "w": "powerful",
+   "s": 1.32,
+   "e": 1.82,
+   "ph": "p\u02c8a\u028a\u025af\u0259l"
+  },
+  {
+   "w": "that",
+   "s": 1.87,
+   "e": 1.985,
+   "ph": "\u00f0\u00e6t"
+  },
+  {
+   "w": "underwater",
+   "s": 2.095,
+   "e": 2.645,
+   "ph": "\u02cc\u028cnd\u025aw\u02c8\u0254\u02d0\u027e\u025a"
+  },
+  {
+   "w": "microphones",
+   "s": 2.695,
+   "e": 3.295,
+   "ph": "m\u02c8a\u026ak\u0279\u0259f\u02cco\u028anz"
+  },
+  {
+   "w": "more",
+   "s": 3.37,
+   "e": 3.545,
+   "ph": "m\u02c8\u0254\u02d0\u0279"
+  },
+  {
+   "w": "than",
+   "s": 3.57,
+   "e": 3.695,
+   "ph": "\u00f0\u0250n"
+  },
+  {
+   "w": "three",
+   "s": 3.77,
+   "e": 3.995,
+   "ph": "\u03b8\u0279\u02c8i\u02d0"
+  },
+  {
+   "w": "thousand",
+   "s": 4.07,
+   "e": 4.42,
+   "ph": "\u03b8\u02c8a\u028az\u0259nd"
+  },
+  {
+   "w": "miles",
+   "s": 4.47,
+   "e": 4.745,
+   "ph": "m\u02c8a\u026alz"
+  },
+  {
+   "w": "away",
+   "s": 4.795,
+   "e": 5.157,
+   "ph": "\u0250w\u02c8e\u026a"
+  },
+  {
+   "w": "detected",
+   "s": 5.22,
+   "e": 5.645,
+   "ph": "d\u026at\u02c8\u025bkt\u1d7bd"
+  },
+  {
+   "w": "it.",
+   "s": 5.695,
+   "e": 5.845,
+   "ph": "\u026at."
+  }
+ ]
+}

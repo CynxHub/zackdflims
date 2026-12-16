@@ -1,5 +1,6 @@
 node_modules/
 .work/
 *.snaps/
-out/frames/
-out/chunks/
+out/
+audio/mix_pre.wav
+audio/mix.wav

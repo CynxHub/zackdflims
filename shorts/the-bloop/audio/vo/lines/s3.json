@@ -1,0 +1,99 @@
+{
+ "audio": "audio/vo/lines/s3.wav",
+ "duration": 6.495,
+ "lead": 0.445,
+ "engine": "Kokoro-82M v1.0 (timestamped ONNX), voice blend am_michael 0.55, am_fenrir 0.45",
+ "speed": 1.15,
+ "words": [
+  {
+   "w": "Its",
+   "s": 0.445,
+   "e": 0.57,
+   "ph": "\u026ats"
+  },
+  {
+   "w": "strange",
+   "s": 0.62,
+   "e": 1.045,
+   "ph": "st\u0279\u02c8e\u026and\u0292"
+  },
+  {
+   "w": "sound",
+   "s": 1.12,
+   "e": 1.516,
+   "ph": "s\u02c8a\u028and"
+  },
+  {
+   "w": "led",
+   "s": 1.695,
+   "e": 1.87,
+   "ph": "l\u02c8\u025bd"
+  },
+  {
+   "w": "some",
+   "s": 1.945,
+   "e": 2.12,
+   "ph": "s\u02cc\u028cm"
+  },
+  {
+   "w": "people",
+   "s": 2.17,
+   "e": 2.495,
+   "ph": "p\u02c8i\u02d0p\u0259l"
+  },
+  {
+   "w": "to",
+   "s": 2.545,
+   "e": 2.62,
+   "ph": "t\u028a"
+  },
+  {
+   "w": "imagine",
+   "s": 2.67,
+   "e": 3.145,
+   "ph": "\u026am\u02c8\u00e6d\u0292\u026an"
+  },
+  {
+   "w": "an",
+   "s": 3.195,
+   "e": 3.245,
+   "ph": "\u0250n"
+  },
+  {
+   "w": "enormous",
+   "s": 3.295,
+   "e": 3.745,
+   "ph": "\u026an\u02c8\u0254\u02d0\u0279m\u0259s"
+  },
+  {
+   "w": "creature",
+   "s": 3.82,
+   "e": 4.246,
+   "ph": "k\u0279\u02c8i\u02d0t\u0283\u025a"
+  },
+  {
+   "w": "hiding",
+   "s": 4.495,
+   "e": 4.845,
+   "ph": "h\u02c8a\u026ad\u026a\u014b"
+  },
+  {
+   "w": "beneath",
+   "s": 4.895,
+   "e": 5.195,
+   "ph": "b\u1d7bn\u02cci\u02d0\u03b8"
+  },
+  {
+   "w": "the",
+   "s": 5.22,
+   "e": 5.32,
+   "ph": "\u00f0\u026a"
+  },
+  {
+   "w": "ocean.",
+   "s": 5.37,
+   "e": 5.707,
+   "ph": "\u02c8o\u028a\u0283\u0259n."
+  }
+ ]
+}

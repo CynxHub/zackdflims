@@ -1,0 +1,99 @@
+{
+ "audio": "audio/vo/lines/s4.wav",
+ "duration": 7.795,
+ "lead": 0.47,
+ "engine": "Kokoro-82M v1.0 (timestamped ONNX), voice blend am_michael 0.55, am_fenrir 0.45",
+ "speed": 1.2,
+ "words": [
+  {
+   "w": "Scientists",
+   "s": 0.47,
+   "e": 1.045,
+   "ph": "s\u02c8a\u026a\u0259nt\u026asts"
+  },
+  {
+   "w": "eventually",
+   "s": 1.12,
+   "e": 1.62,
+   "ph": "\u1d7bv\u02c8\u025bnt\u0283u\u02d0\u0259li"
+  },
+  {
+   "w": "discovered",
+   "s": 1.67,
+   "e": 2.145,
+   "ph": "d\u026ask\u02c8\u028cv\u025ad"
+  },
+  {
+   "w": "that",
+   "s": 2.195,
+   "e": 2.295,
+   "ph": "\u00f0\u02c8\u00e6t"
+  },
+  {
+   "w": "the",
+   "s": 2.345,
+   "e": 2.395,
+   "ph": "\u00f0\u0259"
+  },
+  {
+   "w": "sound",
+   "s": 2.47,
+   "e": 2.795,
+   "ph": "s\u02c8a\u028and"
+  },
+  {
+   "w": "was",
+   "s": 2.845,
+   "e": 2.968,
+   "ph": "w\u028cz"
+  },
+  {
+   "w": "consistent",
+   "s": 3.02,
+   "e": 3.6,
+   "ph": "k\u0259ns\u02c8\u026ast\u0259nt"
+  },
+  {
+   "w": "with",
+   "s": 3.97,
+   "e": 4.12,
+   "ph": "w\u026a\u00f0"
+  },
+  {
+   "w": "massive",
+   "s": 4.195,
+   "e": 4.595,
+   "ph": "m\u02c8\u00e6s\u026av"
+  },
+  {
+   "w": "icebergs",
+   "s": 4.67,
+   "e": 5.189,
+   "ph": "\u02c8a\u026asb\u025c\u02d0\u0261z"
+  },
+  {
+   "w": "cracking",
+   "s": 5.27,
+   "e": 5.67,
+   "ph": "k\u0279\u02c8\u00e6k\u026a\u014b"
+  },
+  {
+   "w": "apart",
+   "s": 5.72,
+   "e": 6.095,
+   "ph": "\u0250p\u02c8\u0251\u02d0\u0279t"
+  },
+  {
+   "w": "near",
+   "s": 6.17,
+   "e": 6.345,
+   "ph": "n\u02c8\u026a\u0279"
+  },
+  {
+   "w": "Antarctica.",
+   "s": 6.42,
+   "e": 7.06,
+   "ph": "\u00e6nt\u02c8\u0251\u02d0\u0279kt\u026ak\u0259."
+  }
+ ]
+}

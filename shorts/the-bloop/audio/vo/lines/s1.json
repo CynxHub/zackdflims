@@ -1,0 +1,93 @@
+{
+ "audio": "audio/vo/lines/s1.wav",
+ "duration": 6.72,
+ "lead": 0.445,
+ "engine": "Kokoro-82M v1.0 (timestamped ONNX), voice blend am_michael 0.55, am_fenrir 0.45",
+ "speed": 1.16,
+ "words": [
+  {
+   "w": "In",
+   "s": 0.445,
+   "e": 0.595,
+   "ph": "\u02c8\u026an"
+  },
+  {
+   "w": "1997,",
+   "s": 0.645,
+   "e": 1.816,
+   "ph": "n\u02c8a\u026anti\u02d0n n\u02c8a\u026antis\u02c8\u025bv\u0259n,"
+  },
+  {
+   "w": "scientists",
+   "s": 2.17,
+   "e": 2.745,
+   "ph": "s\u02c8a\u026a\u0259nt\u026asts"
+  },
+  {
+   "w": "recorded",
+   "s": 2.795,
+   "e": 3.27,
+   "ph": "\u0279\u1d7bk\u02c8\u0254\u02d0\u0279d\u1d7bd"
+  },
+  {
+   "w": "a",
+   "s": 3.32,
+   "e": 3.445,
+   "ph": "\u02c8e\u026a"
+  },
+  {
+   "w": "sound",
+   "s": 3.545,
+   "e": 3.906,
+   "ph": "s\u02c8a\u028and"
+  },
+  {
+   "w": "coming",
+   "s": 3.97,
+   "e": 4.27,
+   "ph": "k\u02c8\u028cm\u026a\u014b"
+  },
+  {
+   "w": "from",
+   "s": 4.32,
+   "e": 4.42,
+   "ph": "f\u0279\u028cm"
+  },
+  {
+   "w": "the",
+   "s": 4.445,
+   "e": 4.52,
+   "ph": "\u00f0\u0259"
+  },
+  {
+   "w": "depths",
+   "s": 4.595,
+   "e": 4.945,
+   "ph": "d\u02c8\u025bp\u03b8s"
+  },
+  {
+   "w": "of",
+   "s": 4.97,
+   "e": 5.02,
+   "ph": "\u028cv"
+  },
+  {
+   "w": "the",
+   "s": 5.045,
+   "e": 5.095,
+   "ph": "\u00f0\u0259"
+  },
+  {
+   "w": "Pacific",
+   "s": 5.145,
+   "e": 5.545,
+   "ph": "p\u0250s\u02c8\u026af\u026ak"
+  },
+  {
+   "w": "Ocean.",
+   "s": 5.595,
+   "e": 5.931,
+   "ph": "\u02c8o\u028a\u0283\u0259n."
+  }
+ ]
+}

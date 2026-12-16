@@ -28,8 +28,8 @@ uniform vec3 uSun; uniform float uSunGlow;
 vec3 waterColor(vec3 dir, float y){
   float depth = max(0.0, uSurfaceY - y);
   float amb = exp(-depth * uDepthK);
-  float up = smoothstep(-0.55, 1.0, dir.y);
-  vec3 c = uWater * mix(uDown, uUp, up * up);
+  float up = smoothstep(-0.95, 1.0, dir.y);
+  vec3 c = uWater * mix(uDown, uUp, pow(up, 1.6));
   float g = max(dot(dir, uSun), 0.0);
   c += uWater * uSunGlow * (pow(g, 6.0) * 0.9 + pow(g, 40.0) * 2.5);
   // depth tints the light toward deep blue
@@ -39,7 +39,9 @@ vec3 waterColor(vec3 dir, float y){
 vec3 waterFog(vec3 col, vec3 wpos){
   vec3 v = wpos - cameraPosition; float d = length(v); vec3 dir = v / max(d, 1e-4);
   vec3 T = exp(-uDensity * uAbs * d);
-  vec3 ws = waterColor(dir, mix(cameraPosition.y, wpos.y, 0.35));
+  // in-scatter: near objects take some of the light level at their own depth; far away it converges on the
+  // background's colour, so distant geometry never draws a seam against the open water
+  vec3 ws = waterColor(dir, mix(cameraPosition.y, wpos.y, 0.35 * exp(-d * uDensity * 1.5)));
   return col * T + ws * (1.0 - T);
 }
 `;
@@ -181,14 +183,16 @@ export function marineSnow({ count = 16000, box = 18, size = 1, fall = 0.03, see
 
 // Volumetric-looking light shafts hanging from the surface: billboarded ribbons along the refracted light direction.
 export function lightShafts({ count = 26, area = 40, len = 70, width = [0.5, 3.0], dir = [0.12, -1, 0.08], y0 = 0, seed = 7,
-  intensity = 1, color = [0.55, 0.8, 1.0], center = [0, 0], fall = 2.2 } = {}) {
+  intensity = 1, color = [0.55, 0.8, 1.0], center = [0, 0], fall = 2.2, keepOut = 0, nearFade = [2, 10] } = {}) {
   const r = rng(seed);
   const base = new THREE.PlaneGeometry(1, 1, 1, 12);
   const g = new THREE.InstancedBufferGeometry();
   g.index = base.index; g.attributes.position = base.attributes.position; g.attributes.uv = base.attributes.uv;
   const st = new Float32Array(count * 4), ph = new Float32Array(count * 2);
   for (let i = 0; i < count; i++) {
-    st[i * 4] = center[0] + (r() - 0.5) * area; st[i * 4 + 1] = y0; st[i * 4 + 2] = center[1] + (r() - 0.5) * area;
+    let x, z;
+    do { x = (r() - 0.5) * area; z = (r() - 0.5) * area; } while (Math.hypot(x, z) < keepOut);
+    st[i * 4] = center[0] + x; st[i * 4 + 1] = y0; st[i * 4 + 2] = center[1] + z;
     st[i * 4 + 3] = width[0] + (width[1] - width[0]) * r() ** 1.5;
     ph[i * 2] = r() * 100; ph[i * 2 + 1] = 0.6 + r() * 0.8;
   }
@@ -196,7 +200,7 @@ export function lightShafts({ count = 26, area = 40, len = 70, width = [0.5, 3.0
   g.setAttribute('aPh', new THREE.InstancedBufferAttribute(ph, 2));
   g.instanceCount = count;
   const uniforms = { ...U, uDir: { value: new THREE.Vector3(...dir).normalize() }, uLen: { value: len }, uInt: { value: intensity },
-    uCol: { value: new THREE.Color(...color) }, uFall: { value: fall } };
+    uCol: { value: new THREE.Color(...color) }, uFall: { value: fall }, uNear: { value: new THREE.Vector2(...nearFade) } };
   const m = new THREE.ShaderMaterial({
     uniforms,
     vertexShader: WATER_GLSL + /* glsl */`
@@ -216,14 +220,14 @@ export function lightShafts({ count = 26, area = 40, len = 70, width = [0.5, 3.0
         gl_Position = projectionMatrix * viewMatrix * vec4(P, 1.0);
       }`,
     fragmentShader: WATER_GLSL + /* glsl */`
-      uniform float uInt, uFall; uniform vec3 uCol;
+      uniform float uInt, uFall; uniform vec3 uCol; uniform vec2 uNear;
       varying vec2 vUv; varying float vDist; varying float vFlick; varying float vFace;
       void main(){
         float s = 1.0 - vUv.y;                      // 0 at the surface, 1 at the far end
         float across = abs(vUv.x - 0.5) * 2.0;
         float prof = pow(1.0 - smoothstep(0.0, 1.0, across), 2.0);
         float a = prof * exp(-s * uFall) * smoothstep(0.0, 0.04, s) * (1.0 - smoothstep(0.75, 1.0, s));
-        a *= vFlick * exp(-uDensity * vDist * 0.8) * (1.0 - vFace * 0.7) * smoothstep(0.3, 3.0, vDist);
+        a *= vFlick * exp(-uDensity * vDist * 0.8) * (1.0 - vFace * 0.7) * smoothstep(uNear.x, uNear.y, vDist);
         gl_FragColor = vec4(uCol * a * uInt, 1.0);
       }`,
     transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
@@ -379,7 +383,7 @@ export function pulseShell({ color = [0.55, 0.85, 1.0], segments = 96 } = {}) {
       void main(){
         vec3 v = normalize(cameraPosition - vW);
         float f = 1.0 - abs(dot(normalize(vN), v));
-        float rim = pow(f, 5.0) * 0.9 + pow(f, 1.5) * 0.06;
+        float rim = pow(f, 3.0) * 0.55 + pow(f, 1.2) * 0.08;
         float n = 0.7 + 0.5 * snoise(vN * 4.0 + vec3(uSeed, uR * 0.05, 0.0));
         float d = length(cameraPosition - vW);
         float a = rim * n * uI * exp(-uDensity * d * 0.9);

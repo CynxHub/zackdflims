@@ -6,6 +6,22 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { FullScreenQuad } from 'three/addons/postprocessing/Pass.js';
 import { NOISE, TONE } from './glsl.js';
 
+const FX_DEFAULT = { bloom: 0.5, bloomRadius: 0.55, bloomThreshold: 0.9, exposure: 1, warp: 0, chroma: 0.0015, vignette: 0.45, grain: 0.035,
+  fade: 0, flash: 0, saturation: 1, contrast: 1.08 };
+function lerpFx(a, b, k) {
+  const o = { ...b };
+  for (const key of Object.keys(FX_DEFAULT)) {
+    const x = a[key] ?? FX_DEFAULT[key], y = b[key] ?? FX_DEFAULT[key];
+    o[key] = x + (y - x) * k;
+  }
+  for (const key of ['lift', 'gain']) {
+    const x = a[key] ?? (key === 'lift' ? [0, 0.006, 0.012] : [1, 1, 1]), y = b[key] ?? (key === 'lift' ? [0, 0.006, 0.012] : [1, 1, 1]);
+    o[key] = x.map((v, i) => v + (y[i] - v) * k);
+  }
+  o.ring = k < 0.5 ? a.ring : b.ring; o.ringAmp = k < 0.5 ? a.ringAmp : b.ringAmp;
+  return o;
+}
+
 const VS = `varying vec2 vUv; void main(){ vUv = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }`;
 
 export class Post {
@@ -102,13 +118,14 @@ export class Post {
     this.finalQuad = new FullScreenQuad(this.finalMat);
   }
 
-  // a, b: { scene, camera } ; mix: { k, type, dir } ; fx: final-pass settings
-  render(a, b, mix, fx) {
+  // a: { scene, camera, fx } ; bFn: () => { scene, camera, fx } for the incoming shot (null: no transition)
+  // mix: { k, type, dir } ; over: final-pass overrides (time, fade)
+  render(a, bFn, mix, over = {}) {
     const r = this.r;
     r.setRenderTarget(this.rtA); r.clear(); r.render(a.scene, a.camera);
-    let src = this.rtA;
-    if (b) {
-      fx.beforeB?.();
+    let src = this.rtA, fx = a.fx || {};
+    if (bFn) {
+      const b = bFn();
       r.setRenderTarget(this.rtB); r.clear(); r.render(b.scene, b.camera);
       const u = this.mixMat.uniforms;
       u.tA.value = this.rtA.texture; u.tB.value = this.rtB.texture; u.uK.value = mix.k;
@@ -116,7 +133,9 @@ export class Post {
       if (mix.dir) u.uDir.value.set(mix.dir[0], mix.dir[1]);
       r.setRenderTarget(this.rtMix); this.mixQuad.render(r);
       src = this.rtMix;
+      fx = lerpFx(fx, b.fx || {}, mix.k);
     }
+    fx = { ...fx, ...over };
     this.bloom.strength = fx.bloom ?? 0.5;
     this.bloom.radius = fx.bloomRadius ?? 0.55;
     this.bloom.threshold = fx.bloomThreshold ?? 0.9;

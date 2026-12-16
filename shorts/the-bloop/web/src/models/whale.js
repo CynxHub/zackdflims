@@ -58,7 +58,7 @@ function bodyGeometry(L, nu = 240, nt = 112) {
     const u = s - 0.06 * Math.sin(2 * Math.PI * s) / (2 * Math.PI) * 2;
     const p = prof(u);
     // splash guard / blowhole bump on top of the head
-    const sg = Math.exp(-((u - 0.155) / 0.018) ** 2) * 0.0045;
+    const sg = Math.exp(-(((u - 0.155) / 0.018) ** 2)) * 0.0045;
     // rostrum ridge: very slight median ridge in front of the blowholes
     const ridge = (u > 0.02 && u < 0.15) ? 0.0012 * Math.sin(Math.PI * (u - 0.02) / 0.13) : 0;
     const top = p.top + sg, bot = p.bot;
@@ -330,18 +330,24 @@ export function makeWhale({ length = 25, seed = 11 } = {}) {
 
 // An unidentified, enormous shape for the "speculation" shot: deliberately featureless,
 // a long tapering mass that bends sideways like nothing that has ever been catalogued.
-export function makeUnknown({ length = 160 } = {}) {
+export function makeUnknown({ length = 150 } = {}) {
   const L = length;
-  const nu = 200, nt = 48;
+  const nu = 220, nt = 56;
   const pos = [], au = [], idx = [];
+  const r = rng(77);
+  // irregular lumps along the body, so nothing about it reads as a known animal
+  const lumps = Array.from({ length: 9 }, () => [0.1 + r() * 0.6, r() * Math.PI * 2, 0.04 + r() * 0.05, 0.08 + r() * 0.14]);
   for (let i = 0; i <= nu; i++) {
     const u = i / nu;
-    const w = 0.045 * Math.sin(Math.min(1, u * 1.6 + 0.05) * Math.PI * 0.62) * (1 - u) ** 0.9 + 0.002;
-    const h = w * 0.8;
+    // blunt, heavy front third; a long tapering tail
+    const w = 0.085 * Math.pow(Math.sin(Math.min(1, u / 0.28) * Math.PI / 2), 0.55) * Math.pow(1 - u, 1.15) + 0.0015;
     for (let j = 0; j <= nt; j++) {
       const th = j / nt * Math.PI * 2;
-      const bulge = 1 + 0.12 * Math.sin(th * 3 + u * 17) * Math.sin(u * 40) * u;
-      pos.push(L * (0.5 - u), L * h * Math.cos(th) * bulge, L * w * Math.sin(th) * bulge);
+      let bump = 1;
+      for (const [lu, lt, la, lw] of lumps) bump += la * Math.exp(-(((u - lu) / lw) ** 2)) * Math.max(0, Math.cos(th - lt)) ** 3;
+      bump += 0.03 * Math.sin(th * 5 + u * 31) * Math.sin(u * 23);
+      const hy = 0.62 * Math.cos(th) * (Math.cos(th) > 0 ? 1.0 : 0.85);
+      pos.push(L * (0.5 - u), L * w * hy * bump, L * w * Math.sin(th) * bump);
       au.push(u);
     }
   }
@@ -353,13 +359,13 @@ export function makeUnknown({ length = 160 } = {}) {
   g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
   g.setAttribute('aU', new THREE.Float32BufferAttribute(au, 1));
   g.setIndex(idx); g.computeVertexNormals();
-  const U2 = { uSwim: { value: 0 }, uAmp: { value: 0.03 * L }, uWaves: { value: 1.3 }, uLen: { value: L } };
-  const mat = uw(new THREE.MeshStandardMaterial({ color: 0x0b1116, roughness: 0.8 }), {
+  const U2 = { uSwim: { value: 0 }, uAmp: { value: 0.025 * L }, uWaves: { value: 1.1 }, uLen: { value: L } };
+  const mat = uw(new THREE.MeshStandardMaterial({ color: 0x080c10, roughness: 0.85, side: THREE.DoubleSide }), {
     key: 'unknown',
     extra: {
       uniforms: U2,
       vertexHead: `attribute float aU; uniform float uSwim, uAmp, uWaves, uLen;`,
-      vertexBegin: `transformed.z += uAmp * smoothstep(0.0, 1.0, aU) * (0.3 + aU) * sin(6.28318 * (uSwim - aU * uWaves));`,
+      vertexBegin: `transformed.z += uAmp * smoothstep(0.1, 1.0, aU) * (0.2 + aU) * sin(6.28318 * (uSwim - aU * uWaves));`,
     },
   });
   const mesh = new THREE.Mesh(g, mat);
