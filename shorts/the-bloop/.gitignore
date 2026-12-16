@@ -1,0 +1,5 @@
+node_modules/
+.work/
+*.snaps/
+out/frames/
+out/chunks/

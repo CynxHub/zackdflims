@@ -1,0 +1,8 @@
+{
+  "name": "the-bloop-short",
+  "private": true,
+  "description": "\"The Terrifying Sound That Came From the Ocean\": a 9:16 three.js short about NOAA's Bloop recording.",
+  "dependencies": {
+    "three": "0.180.0"
+  }
+}
