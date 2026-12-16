@@ -1,6 +1,6 @@
 """Sound design and final mix, generated in code (numpy/scipy) plus the real NOAA recordings.
 
-    python3 tools/mix.py        ->  audio/mix.wav (48 kHz stereo) and web/media/mix.m4a (loudness -14 LUFS, -1.5 dBTP)
+    python3 tools/mix.py        ->  audio/mix.wav (48 kHz stereo) and web/media/mix.mp3 (loudness -14 LUFS, -1.5 dBTP)
 
 Layers: night-surface wash and plunge; deep underwater ambience; distant rumbles; a procedural dark score (drone,
 string-like pad, sub pulse, riser), ducked under the narration; designed hits on the reveals; whooshes on cuts;
@@ -277,8 +277,8 @@ def main():
     # the cut must stay silent after loudnorm too
     a, sr = sf.read(final); a[int(CUT * SR):] = 0; sf.write(final, a, SR, subtype='PCM_24')
     os.makedirs(os.path.join(HERE, 'web', 'media'), exist_ok=True)
-    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', final, '-c:a', 'aac', '-b:a', '256k', os.path.join(HERE, 'web', 'media', 'mix.m4a')], check=True)
-    print('input loudness', j['input_i'], 'LUFS; wrote audio/mix.wav and web/media/mix.m4a')
+    subprocess.run(['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', final, '-c:a', 'libmp3lame', '-b:a', '256k', os.path.join(HERE, 'web', 'media', 'mix.mp3')], check=True)
+    print('input loudness', j['input_i'], 'LUFS; wrote audio/mix.wav and web/media/mix.mp3')
 
 
 if __name__ == '__main__':

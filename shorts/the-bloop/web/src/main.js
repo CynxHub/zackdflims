@@ -11,7 +11,10 @@ import { loadAssets } from './assets.js';
 const qs = new URLSearchParams(location.search);
 const RENDER = qs.has('render');
 const W = 1080, H = 1920;
-const scale = RENDER ? 1 : Math.max(0.25, Math.min(1, parseFloat(qs.get('q') || '1')));
+// live render scale: ?q= wins, then the viewer's saved choice (the player's quality buttons)
+let savedQ = null; try { savedQ = localStorage.getItem('bloop-q'); } catch (e) {}
+const scale = RENDER ? 1 : Math.max(0.25, Math.min(1, parseFloat(qs.get('q') || savedQ || '1')));
+window.QUALITY = scale;
 
 const canvas = document.getElementById('gl');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });

@@ -78,7 +78,7 @@ Each writes `audio/vo/lines/<id>.{wav,json}`. Then rebuild:
 
 ```bash
 python3 tools/build_timeline.py    # places lines, the Bloop and the cut; groups captions -> web/src/timeline.js
-python3 tools/mix.py               # score, ambience, effects, NOAA clips, ducking, loudness -> audio/mix.wav, web/media/mix.m4a
+python3 tools/mix.py               # score, ambience, effects, NOAA clips, ducking, loudness -> audio/mix.wav, web/media/mix.mp3
 node tools/render.cjs video 60 3   # frame-exact render in headless Chromium (3 workers) -> out/silent.mp4
 tools/export.sh                    # mux + encode: web/media/the-terrifying-sound.mp4 (12 Mb/s) and out/..._master.mp4 (CRF 16)
 ```

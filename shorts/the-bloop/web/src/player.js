@@ -8,12 +8,13 @@ export function startPlayer({ renderAt, ready, TL, shots, qs }) {
   const D = TL.DURATION;
   const audio = new Audio();
   audio.preload = 'auto';
-  audio.src = 'media/mix.m4a';
+  audio.src = 'media/mix.mp3';
   let audioOK = true;
-  audio.addEventListener('error', () => { audioOK = false; setStatus('No soundtrack found at web/media/mix.m4a: playing silently.', true); }, { once: true });
+  audio.addEventListener('error', () => { audioOK = false; setStatus('No soundtrack found at web/media/mix.mp3: playing silently.', true); }, { once: true });
   video.src = 'media/the-terrifying-sound.mp4';
   let mode = 'live';
-  let playing = false, clock0 = 0, t0 = 0, cur = parseFloat(qs.get('t') || '0');
+  let resume = null; try { resume = localStorage.getItem('bloop-t'); localStorage.removeItem('bloop-t'); } catch (e) {}
+  let playing = false, clock0 = 0, t0 = 0, cur = parseFloat(qs.get('t') || resume || '0');
   let scrubbing = false;
 
   function setStatus(s, warn) { status.textContent = s; status.className = warn ? 'warn' : ''; }
@@ -97,9 +98,11 @@ export function startPlayer({ renderAt, ready, TL, shots, qs }) {
     $('download').style.display = 'none';
   });
   document.querySelectorAll('#quality button').forEach(b => b.onclick = () => {
-    const u = new URL(location.href); u.searchParams.set('q', b.dataset.v); u.searchParams.set('t', now().toFixed(2)); location.href = u.href;
+    try { localStorage.setItem('bloop-q', b.dataset.v); localStorage.setItem('bloop-t', now().toFixed(2)); } catch (e) {}
+    const u = new URL(location.href);
+    if (u.searchParams.has('q')) { u.searchParams.set('q', b.dataset.v); location.href = u.href; } else location.reload();
   });
-  const q = qs.get('q') || '1';
+  const q = String(window.QUALITY ?? (qs.get('q') || '1'));
   document.querySelectorAll('#quality button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === q));
   addEventListener('keydown', (e) => {
     if (e.target.tagName === 'INPUT' && e.code !== 'Space') return;
