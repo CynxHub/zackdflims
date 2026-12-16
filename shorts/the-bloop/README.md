@@ -80,8 +80,7 @@ Each writes `audio/vo/lines/<id>.{wav,json}`. Then rebuild:
 python3 tools/build_timeline.py    # places lines, the Bloop and the cut; groups captions -> web/src/timeline.js
 python3 tools/mix.py               # score, ambience, effects, NOAA clips, ducking, loudness -> audio/mix.wav, web/media/mix.m4a
 node tools/render.cjs video 60 3   # frame-exact render in headless Chromium (3 workers) -> out/silent.mp4
-ffmpeg -i out/silent.mp4 -i audio/mix.wav -map 0:v -map 1:a -c:v libx264 -preset slow -crf 20 -pix_fmt yuv420p \
-       -c:a aac -b:a 256k -shortest -movflags +faststart web/media/the-terrifying-sound.mp4
+tools/export.sh                    # mux + encode: web/media/the-terrifying-sound.mp4 (12 Mb/s) and out/..._master.mp4 (CRF 16)
 ```
 
 `node tools/render.cjs stills 3.5,12.9,23.5` writes single frames and a contact sheet for checking.

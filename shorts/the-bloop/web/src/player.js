@@ -79,6 +79,7 @@ export function startPlayer({ renderAt, ready, TL, shots, qs }) {
 
   playBtn.onclick = () => (playing ? pause() : play());
   big.onclick = () => play();
+  frame.onclick = () => (playing ? pause() : play());
   $('replay').onclick = () => { seek(0); play(); };
   $('fs').onclick = () => (document.fullscreenElement ? document.exitFullscreen() : app.requestFullscreen?.());
   scrub.oninput = () => { scrubbing = true; seek(scrub.value / 1000 * D); scrubbing = false; };

@@ -97,6 +97,8 @@
   body.render #viewer { display: block; }
   body.render #frame { box-shadow: none; border-radius: 0; }
   body.render #panel, body.render #bigplay { display: none; }
+  /* every control lives in the side panel: nothing is drawn over the picture (click the frame to play/pause) */
+  #bigplay { display: none !important; }
 </style>
 <script type="importmap">
 { "imports": {
