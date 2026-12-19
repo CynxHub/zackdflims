@@ -1,0 +1,21 @@
+{
+  "name": "the-night-the-devil-left-footprints",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "40-second 9:16 3D documentary short about the Devon 'Devil's Footprints' of February 1855, built with three.js",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "stills": "node tools/render.mjs stills",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "mp4-muxer": "^5.2.1",
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  }
+}

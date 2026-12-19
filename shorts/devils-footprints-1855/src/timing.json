@@ -1,0 +1,762 @@
+{
+ "duration": 40.0,
+ "fps": 60,
+ "speechEnd": 38.411,
+ "lines": [
+  {
+   "i": 0,
+   "scene": 1,
+   "s": 0.35,
+   "e": 7.376,
+   "text": "In 1855, an English village woke up to something so disturbing that some residents believed the Devil had visited them."
+  },
+  {
+   "i": 1,
+   "scene": 2,
+   "s": 7.926,
+   "e": 13.66,
+   "text": "Strange footprints appeared across multiple villages, forming long trails through the freshly fallen snow."
+  },
+  {
+   "i": 2,
+   "scene": 3,
+   "s": 14.26,
+   "e": 17.771,
+   "text": "But the disturbing part was where people claimed to find them."
+  },
+  {
+   "i": 3,
+   "scene": 3,
+   "s": 18.121,
+   "e": 22.418,
+   "text": "On rooftops, behind locked gates, and beyond enormous walls."
+  },
+  {
+   "i": 4,
+   "scene": 4,
+   "s": 23.118,
+   "e": 28.311,
+   "text": "Some believed the Devil himself had wandered through their villages while everyone was asleep."
+  },
+  {
+   "i": 5,
+   "scene": 5,
+   "s": 28.961,
+   "e": 33.338,
+   "text": "Animals, unusual snow conditions, and even hoaxes have been suggested."
+  },
+  {
+   "i": 6,
+   "scene": 5,
+   "s": 33.888,
+   "e": 38.411,
+   "text": "But nobody knows exactly what caused all those mysterious footprints."
+  }
+ ],
+ "words": [
+  {
+   "w": "In",
+   "s": 0.45,
+   "e": 0.51,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "1855,",
+   "s": 0.59,
+   "e": 1.571,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "an",
+   "s": 2.011,
+   "e": 2.051,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "English",
+   "s": 2.132,
+   "e": 2.372,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "village",
+   "s": 2.472,
+   "e": 2.732,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "woke",
+   "s": 2.852,
+   "e": 3.012,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "up",
+   "s": 3.092,
+   "e": 3.172,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "to",
+   "s": 3.233,
+   "e": 3.273,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "something",
+   "s": 3.373,
+   "e": 3.673,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "so",
+   "s": 3.793,
+   "e": 3.853,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "disturbing",
+   "s": 3.973,
+   "e": 4.474,
+   "line": 0,
+   "hi": true,
+   "conf": 0.999
+  },
+  {
+   "w": "that",
+   "s": 4.854,
+   "e": 4.954,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "some",
+   "s": 5.054,
+   "e": 5.194,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "residents",
+   "s": 5.274,
+   "e": 5.655,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "believed",
+   "s": 5.755,
+   "e": 6.015,
+   "line": 0,
+   "hi": false,
+   "conf": 0.995
+  },
+  {
+   "w": "the",
+   "s": 6.055,
+   "e": 6.115,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "Devil",
+   "s": 6.155,
+   "e": 6.375,
+   "line": 0,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "had",
+   "s": 6.435,
+   "e": 6.535,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "visited",
+   "s": 6.615,
+   "e": 6.936,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "them.",
+   "s": 6.996,
+   "e": 7.176,
+   "line": 0,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "Strange",
+   "s": 8.087,
+   "e": 8.427,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "footprints",
+   "s": 8.508,
+   "e": 8.969,
+   "line": 1,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "appeared",
+   "s": 9.029,
+   "e": 9.329,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "across",
+   "s": 9.37,
+   "e": 9.65,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "multiple",
+   "s": 9.73,
+   "e": 10.071,
+   "line": 1,
+   "hi": false,
+   "conf": 0.981
+  },
+  {
+   "w": "villages,",
+   "s": 10.131,
+   "e": 10.552,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "forming",
+   "s": 10.973,
+   "e": 11.274,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "long",
+   "s": 11.354,
+   "e": 11.555,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "trails",
+   "s": 11.655,
+   "e": 12.016,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "through",
+   "s": 12.076,
+   "e": 12.256,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "the",
+   "s": 12.296,
+   "e": 12.357,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "freshly",
+   "s": 12.397,
+   "e": 12.717,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "fallen",
+   "s": 12.818,
+   "e": 13.078,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "snow.",
+   "s": 13.239,
+   "e": 13.439,
+   "line": 1,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "But",
+   "s": 14.34,
+   "e": 14.44,
+   "line": 2,
+   "hi": false,
+   "conf": 0.999
+  },
+  {
+   "w": "the",
+   "s": 14.48,
+   "e": 14.561,
+   "line": 2,
+   "hi": false,
+   "conf": 0.853
+  },
+  {
+   "w": "disturbing",
+   "s": 14.621,
+   "e": 15.082,
+   "line": 2,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "part",
+   "s": 15.162,
+   "e": 15.383,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "was",
+   "s": 15.865,
+   "e": 15.965,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "where",
+   "s": 16.045,
+   "e": 16.186,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "people",
+   "s": 16.266,
+   "e": 16.567,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "claimed",
+   "s": 16.667,
+   "e": 16.988,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "to",
+   "s": 17.048,
+   "e": 17.109,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "find",
+   "s": 17.169,
+   "e": 17.389,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "them.",
+   "s": 17.45,
+   "e": 17.61,
+   "line": 2,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "On",
+   "s": 18.241,
+   "e": 18.342,
+   "line": 3,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "rooftops,",
+   "s": 18.462,
+   "e": 19.064,
+   "line": 3,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "behind",
+   "s": 19.386,
+   "e": 19.767,
+   "line": 3,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "locked",
+   "s": 19.848,
+   "e": 20.129,
+   "line": 3,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "gates,",
+   "s": 20.189,
+   "e": 20.51,
+   "line": 3,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "and",
+   "s": 20.832,
+   "e": 20.932,
+   "line": 3,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "beyond",
+   "s": 20.972,
+   "e": 21.273,
+   "line": 3,
+   "hi": false,
+   "conf": 0.995
+  },
+  {
+   "w": "enormous",
+   "s": 21.354,
+   "e": 21.755,
+   "line": 3,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "walls.",
+   "s": 21.876,
+   "e": 22.197,
+   "line": 3,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "Some",
+   "s": 23.298,
+   "e": 23.479,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "believed",
+   "s": 23.559,
+   "e": 23.98,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "the",
+   "s": 24.181,
+   "e": 24.261,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "Devil",
+   "s": 24.381,
+   "e": 24.622,
+   "line": 4,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "himself",
+   "s": 24.702,
+   "e": 25.123,
+   "line": 4,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "had",
+   "s": 25.223,
+   "e": 25.344,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "wandered",
+   "s": 25.464,
+   "e": 25.805,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "through",
+   "s": 25.865,
+   "e": 26.065,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "their",
+   "s": 26.106,
+   "e": 26.246,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "villages",
+   "s": 26.286,
+   "e": 26.707,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "while",
+   "s": 26.908,
+   "e": 27.068,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "everyone",
+   "s": 27.188,
+   "e": 27.549,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "was",
+   "s": 27.609,
+   "e": 27.71,
+   "line": 4,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "asleep.",
+   "s": 27.77,
+   "e": 28.151,
+   "line": 4,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "Animals,",
+   "s": 29.102,
+   "e": 29.563,
+   "line": 5,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "unusual",
+   "s": 29.885,
+   "e": 30.266,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "snow",
+   "s": 30.386,
+   "e": 30.547,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "conditions,",
+   "s": 30.627,
+   "e": 31.149,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "and",
+   "s": 31.37,
+   "e": 31.471,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "even",
+   "s": 31.531,
+   "e": 31.691,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "hoaxes",
+   "s": 31.772,
+   "e": 32.173,
+   "line": 5,
+   "hi": true,
+   "conf": 0.996
+  },
+  {
+   "w": "have",
+   "s": 32.253,
+   "e": 32.374,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "been",
+   "s": 32.414,
+   "e": 32.535,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "suggested.",
+   "s": 32.595,
+   "e": 33.097,
+   "line": 5,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "But",
+   "s": 33.948,
+   "e": 34.089,
+   "line": 6,
+   "hi": false,
+   "conf": 0.999
+  },
+  {
+   "w": "nobody",
+   "s": 34.249,
+   "e": 34.611,
+   "line": 6,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "knows",
+   "s": 34.692,
+   "e": 34.993,
+   "line": 6,
+   "hi": false,
+   "conf": 0.998
+  },
+  {
+   "w": "exactly",
+   "s": 35.134,
+   "e": 35.697,
+   "line": 6,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "what",
+   "s": 35.797,
+   "e": 35.918,
+   "line": 6,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "caused",
+   "s": 36.039,
+   "e": 36.36,
+   "line": 6,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "all",
+   "s": 36.541,
+   "e": 36.682,
+   "line": 6,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "those",
+   "s": 36.762,
+   "e": 36.943,
+   "line": 6,
+   "hi": false,
+   "conf": 1.0
+  },
+  {
+   "w": "mysterious",
+   "s": 37.044,
+   "e": 37.587,
+   "line": 6,
+   "hi": true,
+   "conf": 1.0
+  },
+  {
+   "w": "footprints.",
+   "s": 37.687,
+   "e": 38.19,
+   "line": 6,
+   "hi": true,
+   "conf": 1.0
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+stills/
+out/*.mp4
+*.silent.mp4
+# generated audio: rebuilt by tools/sfx.py from audio/narration.wav (the player uses public/audio/soundtrack.mp3)
+audio/bed.wav
+audio/mix_premaster.wav
+audio/soundtrack.wav
+# narration takes and intermediates (the chosen lines and the assembled narration are kept)
+audio/vo/*_take*.wav
+audio/vo/proc_*.wav
+audio/vo/_ref_raw.wav
+__pycache__/

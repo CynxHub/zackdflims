@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Night the Devil Left Footprints</title>
+<meta name="claude:search" content="A 40-second vertical 3D mini-documentary about the Devil's Footprints, the hoof-like marks found in the snow across South Devon in February 1855. It plays live in the browser with narration, word-by-word captions, snow, fog and candlelight, with play, replay, scrub, fullscreen and MP4 export controls beside the 9:16 frame. A short-form horror history explainer.">
+<style>
+  @font-face { font-family: 'Montserrat'; src: url('./fonts/montserrat-latin-800-normal.woff2') format('woff2'); font-weight: 800; }
+  @font-face { font-family: 'Inter'; src: url('./fonts/inter-600-normal.woff2') format('woff2'); font-weight: 500 600; }
+  @font-face { font-family: 'Inter'; src: url('./fonts/inter-700-normal.woff2') format('woff2'); font-weight: 700; }
+  @font-face { font-family: 'Newsreader'; src: url('./fonts/Newsreader-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; }
+  @font-face { font-family: 'JetBrains Mono'; src: url('./fonts/jetbrains-mono-latin-500-normal.woff2') format('woff2'); font-weight: 500; }
+  :root { --bg: #0b0c0f; --panel: #15171c; --line: #262a32; --text: #e9e5dd; --muted: #8d8a84; --red: #b3141c; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text); font: 500 14px/1.4 Inter, system-ui, sans-serif; }
+  body { display: flex; align-items: center; justify-content: center; gap: 28px; padding: 18px; }
+  #stageWrap { position: relative; height: calc(100vh - 36px); aspect-ratio: 9 / 16; max-width: calc((100vh - 36px) * 9 / 16); background: #000; border-radius: 6px; overflow: hidden; box-shadow: 0 20px 60px rgba(0,0,0,.6); }
+  #out, #vid { width: 100%; height: 100%; display: block; object-fit: contain; background: #000; }
+  [hidden] { display: none !important; }
+  #stageWrap:fullscreen { border-radius: 0; height: 100vh; max-width: none; margin: auto; }
+  #loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; background: #000; color: var(--muted); font-size: 13px; letter-spacing: .08em; text-transform: uppercase; }
+  #loading .bar { width: 50%; height: 2px; background: #222; } #loading .bar i { display: block; height: 100%; width: 0; background: var(--red); transition: width .2s; }
+  #panel { width: 340px; display: flex; flex-direction: column; gap: 16px; }
+  h1 { font: 500 26px/1.15 Newsreader, Georgia, serif; margin: 0; }
+  .sub { color: var(--muted); font-size: 12px; margin-top: 6px; }
+  .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+  button { white-space: nowrap; }
+  button, select { background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; font: 600 13px Inter, sans-serif; cursor: pointer; }
+  button:hover:not(:disabled) { border-color: #444a55; } button:disabled { opacity: .45; cursor: default; }
+  button.primary { background: var(--red); border-color: var(--red); color: #fff; min-width: 92px; }
+  #seek { width: 100%; accent-color: var(--red); }
+  #time { font: 500 12px 'JetBrains Mono', monospace; color: var(--muted); min-width: 110px; text-align: right; }
+  .box { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; }
+  .box h2 { font: 700 11px Inter, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+  #status { color: var(--muted); font-size: 12px; min-height: 18px; }
+  .notes { color: var(--muted); font-size: 12px; } .notes b { color: var(--text); font-weight: 600; }
+  a { color: #e0b9a0; }
+  @media (max-width: 760px) { body { flex-direction: column; } #stageWrap { height: auto; width: 100%; max-width: 420px; } #panel { width: 100%; max-width: 420px; } }
+</style>
+</head>
+<body>
+  <div id="stageWrap">
+    <canvas id="out" width="1080" height="1920"></canvas>
+    <video id="vid" playsinline preload="metadata" hidden></video>
+    <div id="loading"><div id="loadText">Building the village…</div><div class="bar"><i id="loadBar"></i></div></div>
+  </div>
+  <div id="panel">
+    <div>
+      <h1>The Night the Devil Left Footprints</h1>
+      <div class="sub">Devon, February 1855 · 40 s · 1080×1920 · 9:16</div>
+    </div>
+    <div class="row">
+      <button id="play" class="primary" disabled>Play</button>
+      <button id="replay" disabled title="Replay from the start">Replay</button>
+      <button id="fs" title="Fullscreen (F)">Fullscreen</button>
+      <button id="mute" title="Mute (M)">Sound on</button>
+    </div>
+    <div>
+      <input id="seek" type="range" min="0" max="40" step="0.01" value="0">
+      <div class="row" style="justify-content: space-between"><span id="shotName" class="sub" style="margin:0"></span><span id="time">0.00 / 40.00</span></div>
+    </div>
+    <div class="box">
+      <h2>Picture</h2>
+      <div class="row">
+        <select id="source" title="Live 3D renders every frame in your browser; the MP4 is the finished 60 fps render">
+          <option value="live" selected>Live 3D</option>
+          <option value="mp4" id="srcMp4" disabled>Rendered MP4</option>
+        </select>
+        <select id="quality">
+          <option value="0.5">Draft (540×960)</option>
+          <option value="0.75" selected>High (810×1440)</option>
+          <option value="1">Full (1080×1920)</option>
+        </select>
+      </div>
+    </div>
+    <div class="box">
+      <h2>Export</h2>
+      <div class="row">
+        <button id="export">Render MP4 here</button>
+        <select id="fps"><option value="60" selected>60 fps</option><option value="30">30 fps</option></select>
+      </div>
+      <div id="status"></div>
+      <div class="notes" id="dl"></div>
+    </div>
+    <div class="box notes">
+      <h2>About</h2>
+      <b>Live 3D</b> renders the film in your browser as you watch; <b>Rendered MP4</b> plays the finished 60 fps render (smoother on phones). Everything you see is generated in code with three.js: village, villagers, snow, fog and prints.
+      The narration is an AI voice (Chatterbox, open-source) and the captions follow its word timestamps from forced alignment.
+      <b>Speculation</b> and <b>theories</b> are labelled on screen. Sources: <i>The Times</i>, 16 Feb 1855; <i>Illustrated London News</i>, 24 Feb, 3 &amp; 10 Mar 1855.
+    </div>
+  </div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

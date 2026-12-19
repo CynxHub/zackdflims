@@ -1,0 +1,57 @@
+{
+ "title": "The Night the Devil Left Footprints",
+ "note": "'text' is what the captions show (the brief's narration, verbatim). 'tts' is what the narrator is asked to say: same words, numbers spelled out, punctuation tuned for pauses. 'take' (optional) picks a specific generated take over the automatic choice.",
+ "lines": [
+  {
+   "scene": 1,
+   "text": "In 1855, an English village woke up to something so disturbing that some residents believed the Devil had visited them.",
+   "tts": "In eighteen fifty-five, an English village woke up to something so disturbing, that some residents believed the Devil had visited them.",
+   "exaggeration": 0.4,
+   "cfg": 0.3
+  },
+  {
+   "scene": 2,
+   "text": "Strange footprints appeared across multiple villages, forming long trails through the freshly fallen snow.",
+   "tts": "Strange footprints appeared across multiple villages, forming long trails through the freshly fallen snow.",
+   "exaggeration": 0.42,
+   "cfg": 0.3
+  },
+  {
+   "scene": 3,
+   "text": "But the disturbing part was where people claimed to find them.",
+   "tts": "But the disturbing part, was where people claimed to find them.",
+   "exaggeration": 0.47,
+   "cfg": 0.3
+  },
+  {
+   "scene": 3,
+   "text": "On rooftops, behind locked gates, and beyond enormous walls.",
+   "tts": "On rooftops. Behind locked gates. And beyond enormous walls.",
+   "exaggeration": 0.5,
+   "cfg": 0.3
+  },
+  {
+   "scene": 4,
+   "text": "Some believed the Devil himself had wandered through their villages while everyone was asleep.",
+   "tts": "Some believed the Devil himself had wandered through their villages, while everyone was asleep.",
+   "exaggeration": 0.52,
+   "cfg": 0.28
+  },
+  {
+   "scene": 5,
+   "text": "Animals, unusual snow conditions, and even hoaxes have been suggested.",
+   "tts": "Animals, unusual snow conditions, and even hoaxes have been suggested.",
+   "exaggeration": 0.42,
+   "cfg": 0.3,
+   "take": 2
+  },
+  {
+   "scene": 5,
+   "text": "But nobody knows exactly what caused all those mysterious footprints.",
+   "tts": "But nobody knows exactly what caused all those mysterious footprints.",
+   "exaggeration": 0.55,
+   "cfg": 0.25,
+   "take": 2
+  }
+ ]
+}
