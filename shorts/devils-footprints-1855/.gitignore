@@ -12,3 +12,4 @@ audio/vo/*_take*.wav
 audio/vo/proc_*.wav
 audio/vo/_ref_raw.wav
 __pycache__/
+out/artifact/
