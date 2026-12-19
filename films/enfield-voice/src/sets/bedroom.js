@@ -201,7 +201,7 @@ export async function buildBedroom(engine, chars) {
           l_upper: [-30, 0, -14], r_upper: [-36, 0, 16], l_fore: [-62, 0, 14], r_fore: [-70, 0, -12] }));
         grosse.face({ brow: 0.3, jaw: 0.04 });
         grosse.look(janet.worldOf('head').toArray());
-        stand(playfair, 1.05, 1.15, -2.6);
+        stand(playfair, 1.5, 1.32, -2.3);  // by the door, clear of the 3A camera arc
         playfair.pose(compose(POSES.stand, idle(t, 1, 11), { l_upper: [-6, 0, -4], r_upper: [-6, 0, 4], l_fore: [-24, 0, 6], r_fore: [-24, 0, -6], head: [6, 0, 0] }));
         playfair.face({ brow: 0.25 });
         playfair.look(janet.worldOf('head').toArray());

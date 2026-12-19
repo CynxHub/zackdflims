@@ -6,3 +6,6 @@ audio/mix.wav
 audio/bed.wav
 audio/narration.wav
 __pycache__/
+page/film.mp4
+out/parts.txt
+out/fix*.mp4

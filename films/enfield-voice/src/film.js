@@ -143,7 +143,7 @@ export function makeShots(sets, tl) {
       frame: (lt, t) => {
         const len = c.s3b - c.s3a;
         const ang = lerp(-0.25, 0.12, smoother(lt / len));
-        const r = 2.15, cx = 0.05, cz = -0.45;
+        const r = 1.75, cx = 0.05, cz = -0.45;  // the front wall is at z = 1.7: stay inside the room
         const cm = move(lt, { pos: [cx + Math.sin(ang) * r * 0.6 + 0.55, 1.42 - lt * 0.05, cz + Math.cos(ang) * r], look: [cx - 0.05, 0.78, cz - 0.15], fov: 40, hand: 0.01 });
         return { camera: cm, fx: { ...INTERIOR, exposure: 1.05, flash: Math.exp(-(t - at('but')) * 12) * 0.35 * (t > at('but') ? 1 : 0), dof: { focus: focusOn(cm, [-0.2, 0.9, -0.5]), aperture: 0.7, maxBlur: 6 } },
           state: { mode: 'session', level: 0.15 + 0.1 * Math.abs(noise1(t * 6)), speak: 0 } };

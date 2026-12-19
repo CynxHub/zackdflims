@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Girl Who Spoke With a Dead Man's Voice</title>
+<meta name="claude:search" content="A 40-second vertical 3D documentary short about the Enfield poltergeist case in London, 1977, playable on a dark cinema-style page. Beside the film, a key explains its on-screen tags for reconstructions, historical reports and unproven claims, with what the record says, how the film was made, and sources. A miniature paranormal documentary, YouTube Short or TikTok-style explainer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a09;--panel:#151311;--line:#2a2622;--ink:#ece7df;--dim:#a39d93;--red:#e5322d;--amber:#f2a33a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--amber)}
+main{max-width:1240px;margin:0 auto;padding:28px 20px 56px;display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:40px;align-items:start}
+.film{position:sticky;top:20px}
+video{display:block;height:min(86vh,900px);max-width:100%;aspect-ratio:9/16;background:#000;border-radius:6px;box-shadow:0 20px 60px rgba(0,0,0,.7)}
+h1{font:600 46px/1.05 Oswald,Impact,sans-serif;margin:4px 0 12px;letter-spacing:.005em}
+h1 em{font-style:normal;color:var(--red)}
+h2{font:500 24px/1.15 Oswald,Impact,sans-serif;margin:36px 0 12px}
+p{margin:8px 0;max-width:66ch}
+.lead{font-size:17px;color:#d8d2c8}
+.tags{display:grid;gap:10px;margin-top:6px}
+.tag{display:grid;grid-template-columns:12px minmax(0,1fr);gap:12px;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:8px}
+.tag i{width:12px;height:12px;border-radius:50%;margin-top:5px}
+.tag b{display:block;font-size:13px;letter-spacing:.02em}
+.tag span{color:var(--dim);font-size:15px}
+ol{margin:0;padding:0;list-style:none;border-left:2px solid var(--line)}
+ol li{padding:0 0 14px 18px;position:relative}
+ol li::before{content:"";position:absolute;left:-6px;top:8px;width:10px;height:10px;border-radius:50%;background:var(--amber)}
+ol li b{display:block;font:500 18px/1.3 Oswald,Impact,sans-serif;color:var(--amber)}
+.made{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
+.made div{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.made b{display:block;margin-bottom:2px}
+.made span{color:var(--dim);font-size:15px}
+.src li{margin:4px 0;color:var(--dim)}
+small{color:var(--dim);font-size:13px}
+@media(max-width:860px){main{grid-template-columns:minmax(0,1fr)}.film{position:static;justify-self:center}video{height:auto;width:min(100%,460px)}h1{font-size:36px}}
+</style>
+</head>
+<body>
+<main>
+  <div class="film">
+    <video src="film.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+  </div>
+  <div>
+    <h1>The Girl Who Spoke With a <em>Dead Man's</em> Voice</h1>
+    <p class="lead">A 40-second documentary short about the Enfield case, London, 1977. Every frame, voice and sound was generated: 3D characters and rooms, a neural narrator, word-synced captions and a synthesised score.</p>
+
+    <h2>What the on-screen tags mean</h2>
+    <div class="tags" id="tags"></div>
+
+    <h2>What the record says</h2>
+    <ol id="record"></ol>
+
+    <h2>How it was made</h2>
+    <div class="made" id="made"></div>
+
+    <h2>Sources</h2>
+    <ul class="src" id="src"></ul>
+    <p><small>The people on screen are period types, not likenesses. The newspaper in the film is an invented prop.</small></p>
+  </div>
+</main>
+<script>
+{
+  const tags = [
+    ['#ffffff', 'Dramatized reconstruction', 'Staged scenes based on the family\'s and investigators\' own accounts.'],
+    ['#f2c14e', 'Historical report', 'Things on record: the police statement, the tapes, Janet\'s later admission.'],
+    ['#ff3b3b', 'Visualization of an unproven claim', 'The translucent old man shows what the voice said about itself. Not evidence.'],
+    ['#7fd0ff', 'Illustrative graphic', 'The waveform is not the actual recording, and the film never voices "Bill".'],
+    ['#9be37a', 'Documented skepticism', 'Some investigators suspected the voice was produced by the girls.'],
+  ];
+  const record = [
+    ['August 1977', 'Peggy Hodgson calls the police to her council house in Enfield, north London. WPC Carolyn Heeps later signs a statement that she saw a chair slide across the floor.'],
+    ['1977 – 78', 'Maurice Grosse and Guy Lyon Playfair of the Society for Psychical Research investigate and record many hours of audio tape.'],
+    ['1977 – 78', 'Eleven-year-old Janet speaks in a deep, rough voice that calls itself "Bill" and says he died in a chair downstairs. A former occupant, Bill Wilkins, had died in the house in 1963.'],
+    ['1978', 'BBC Radio 4 broadcasts a programme on the case, produced by Rosalind Morris.'],
+    ['1980', 'In an ITV interview Janet admits faking incidents "once or twice … just to see if Mr Grosse and Mr Playfair would catch us", adding "They always did." Years later she put the faked share at about 2% and said the rest was real.'],
+    ['Skeptics', 'SPR members Anita Gregory and John Beloff suspected ventriloquism and trickery; believers and skeptics still disagree about the recordings.'],
+  ];
+  const made = [
+    ['Narration', 'Kokoro-82M, a local neural voice, with breaths, pauses and rising tension. No browser text-to-speech.'],
+    ['Captions', 'Word times from forced alignment (NVIDIA Parakeet), shown 2–4 words at a time, key words in red.'],
+    ['Picture', 'three.js: procedural skinned characters, five 1970s sets, physical lights, depth of field, 1080×1920 at 60 fps.'],
+    ['Sound', 'Synthesised knocks, creaks, tape hiss, mains hum and a drone score, mixed 12–28 LU under the voice.'],
+  ];
+  const src = [
+    ['https://en.wikipedia.org/wiki/Enfield_Poltergeist', 'Wikipedia: Enfield Poltergeist'],
+    ['https://psi-encyclopedia.spr.ac.uk/articles/enfield-poltergeist', 'Society for Psychical Research, Psi Encyclopedia: Enfield Poltergeist'],
+    ['https://en.wikipedia.org/wiki/Anita_Gregory', 'Wikipedia: Anita Gregory (skeptical SPR investigator)'],
+    ['https://www.denofgeek.com/movies/the-conjuring-2-enfield-case-true-story-janet-bill-wilkins-tape', 'Den of Geek: the Enfield case and the Bill Wilkins tape'],
+    ['https://www.timeout.com/london/blog/five-reasons-why-londons-most-famous-poltergeist-case-is-a-hoax-061616', 'Time Out London: reasons the case may be a hoax'],
+  ];
+  const esc = s => s.replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  document.getElementById('tags').innerHTML = tags.map(([c, t, d]) => `<div class="tag"><i style="background:${c}"></i><div><b>${esc(t)}</b><span>${esc(d)}</span></div></div>`).join('');
+  document.getElementById('record').innerHTML = record.map(([d, t]) => `<li><b>${esc(d)}</b>${esc(t)}</li>`).join('');
+  document.getElementById('made').innerHTML = made.map(([h, t]) => `<div><b>${esc(h)}</b><span>${esc(t)}</span></div>`).join('');
+  document.getElementById('src').innerHTML = src.map(([u, t]) => `<li><a href="${u}">${esc(t)}</a></li>`).join('');
+}
+</script>
+</body>
+</html>
