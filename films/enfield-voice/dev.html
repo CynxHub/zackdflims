@@ -1,0 +1,56 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>dev viewer</title>
+<style>html,body{margin:0;background:#111} canvas{display:block}</style>
+<script type="importmap">{ "imports": { "three": "./node_modules/three/build/three.module.js", "three/addons/": "./node_modules/three/examples/jsm/" } }</script>
+</head>
+<body>
+<canvas id="out" width="1080" height="1920"></canvas>
+<script type="module">
+// Character / prop look-dev: dev.html?char=janet&view=face|body|back&pose=stand|sit&jaw=0.5
+import * as THREE from 'three';
+import { Engine } from './src/core/engine.js';
+import { loadCharacter, POSES } from './src/assets/human.js';
+import { place, cam } from './src/core/util.js';
+const q = new URLSearchParams(location.search);
+const engine = new Engine(document.getElementById('out'), { scale: Number(q.get('scale') || 0.6) });
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0x1a1c20);
+scene.environment = engine.envFrom(s => {
+  s.add(new THREE.Mesh(new THREE.SphereGeometry(10, 16, 8), new THREE.MeshBasicMaterial({ color: 0x202428, side: THREE.BackSide })));
+  const p = new THREE.Mesh(new THREE.PlaneGeometry(6, 4), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }));
+  p.position.set(-4, 4, 5); p.lookAt(0, 0, 0); s.add(p);
+});
+scene.environmentIntensity = 0.5;
+const key = new THREE.DirectionalLight(0xfff1e0, 3.0); key.position.set(-2, 3, 4); key.castShadow = true;
+key.shadow.mapSize.set(1024, 1024); key.shadow.bias = -0.0003; key.shadow.normalBias = 0.01;
+Object.assign(key.shadow.camera, { left: -1.5, right: 1.5, top: 2, bottom: -0.2 });
+scene.add(key);
+const rim = new THREE.DirectionalLight(0xbfd4ff, 2.0); rim.position.set(3, 2, -3); scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xb0c0d0, 0x302820, 0.6));
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(10, 10), new THREE.MeshStandardMaterial({ color: 0x3a3632, roughness: 0.9 }));
+floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+const kind = await loadCharacter(q.get('char') || 'janet');
+const p = kind.create();
+scene.add(p.root);
+const pose = q.get('pose') || 'stand';
+p.pose(POSES[pose] || {});
+if (pose === 'sit') p.root.position.y = -0.0;
+p.face({ jaw: Number(q.get('jaw') || 0), brow: Number(q.get('brow') || 0), smile: Number(q.get('smile') || 0) });
+const view = q.get('view') || 'body';
+const camera = cam(view === 'face' ? 22 : 30);
+const hz = p.meta.height;
+const headY = p.worldOf('head').y + 0.09;
+const turn = Number(q.get('turn') || 0) * Math.PI / 180;
+const dist = view === 'face' ? 0.85 : view === 'bust' ? 1.6 : 4.2;
+const ty = view === 'body' ? hz * 0.52 : headY - (view === 'bust' ? 0.15 : 0);
+const cp = [Math.sin(turn) * dist, ty + (view === 'body' ? 0.1 : 0.02), Math.cos(turn) * dist];
+p.look([cp[0], cp[1], cp[2]]);
+place(camera, cp, [0, ty, 0]);
+engine.render(scene, camera, { dof: null, grain: 0.0, vignette: 0.2, exposure: 1.0 }, 0);
+window.devReady = true;
+</script>
+</body>
+</html>

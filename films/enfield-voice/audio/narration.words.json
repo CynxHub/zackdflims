@@ -1,0 +1,767 @@
+{
+ "duration": 37.903,
+ "source": "narration.raw.wav",
+ "words": [
+  {
+   "w": "In",
+   "s": 0.31,
+   "sid": "s1",
+   "e": 0.47,
+   "key": false
+  },
+  {
+   "w": "1977,",
+   "s": 0.47,
+   "sid": "s1",
+   "e": 1.71,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "an",
+   "s": 1.995,
+   "sid": "s1",
+   "e": 2.075,
+   "key": false
+  },
+  {
+   "w": "ordinary",
+   "s": 2.07,
+   "sid": "s1",
+   "e": 2.71,
+   "key": false
+  },
+  {
+   "w": "family",
+   "s": 2.71,
+   "sid": "s1",
+   "e": 3.11,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "in",
+   "s": 3.11,
+   "sid": "s1",
+   "e": 3.35,
+   "key": false
+  },
+  {
+   "w": "London",
+   "s": 3.35,
+   "sid": "s1",
+   "e": 3.66,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "reported",
+   "s": 3.75,
+   "sid": "s1",
+   "e": 4.31,
+   "key": false
+  },
+  {
+   "w": "something",
+   "s": 4.31,
+   "sid": "s1",
+   "e": 4.63,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "that",
+   "s": 4.63,
+   "sid": "s1",
+   "e": 4.79,
+   "key": false
+  },
+  {
+   "w": "would",
+   "s": 4.79,
+   "sid": "s1",
+   "e": 5.03,
+   "key": false
+  },
+  {
+   "w": "become",
+   "s": 5.03,
+   "sid": "s1",
+   "e": 5.27,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "one",
+   "s": 5.27,
+   "sid": "s1",
+   "e": 5.43,
+   "key": false
+  },
+  {
+   "w": "of",
+   "s": 5.43,
+   "sid": "s1",
+   "e": 5.51,
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 5.51,
+   "sid": "s1",
+   "e": 5.67,
+   "key": false
+  },
+  {
+   "w": "world's",
+   "s": 5.67,
+   "sid": "s1",
+   "e": 6.07,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "most",
+   "s": 6.07,
+   "sid": "s1",
+   "e": 6.33,
+   "key": false
+  },
+  {
+   "w": "famous",
+   "s": 6.375,
+   "sid": "s1",
+   "e": 6.71,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "ghost",
+   "s": 6.71,
+   "sid": "s1",
+   "e": 7.11,
+   "key": true
+  },
+  {
+   "w": "stories.",
+   "s": 7.11,
+   "sid": "s1",
+   "e": 7.615,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "Furniture",
+   "s": 8.085,
+   "sid": "s2",
+   "e": 8.622,
+   "key": true
+  },
+  {
+   "w": "supposedly",
+   "s": 8.622,
+   "sid": "s2",
+   "e": 9.182,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "moved",
+   "s": 9.182,
+   "sid": "s2",
+   "e": 9.502,
+   "key": false
+  },
+  {
+   "w": "on",
+   "s": 9.502,
+   "sid": "s2",
+   "e": 9.662,
+   "key": false
+  },
+  {
+   "w": "its",
+   "s": 9.662,
+   "sid": "s2",
+   "e": 9.822,
+   "key": false
+  },
+  {
+   "w": "own,",
+   "s": 9.822,
+   "sid": "s2",
+   "e": 10.07,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "strange",
+   "s": 10.335,
+   "sid": "s2",
+   "e": 10.782,
+   "key": false
+  },
+  {
+   "w": "knocking",
+   "s": 10.782,
+   "sid": "s2",
+   "e": 11.342,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "came",
+   "s": 11.342,
+   "sid": "s2",
+   "e": 11.582,
+   "key": false
+  },
+  {
+   "w": "from",
+   "s": 11.582,
+   "sid": "s2",
+   "e": 11.742,
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 11.742,
+   "sid": "s2",
+   "e": 11.902,
+   "key": false
+  },
+  {
+   "w": "walls,",
+   "s": 11.902,
+   "sid": "s2",
+   "e": 12.34,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "and",
+   "s": 12.462,
+   "sid": "s2",
+   "e": 12.56,
+   "key": false
+  },
+  {
+   "w": "even",
+   "s": 12.575,
+   "sid": "s2",
+   "e": 12.942,
+   "key": false
+  },
+  {
+   "w": "police",
+   "s": 12.942,
+   "sid": "s2",
+   "e": 13.502,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "became",
+   "s": 13.502,
+   "sid": "s2",
+   "e": 13.822,
+   "key": false
+  },
+  {
+   "w": "involved.",
+   "s": 13.822,
+   "sid": "s2",
+   "e": 14.215,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "But",
+   "s": 14.99,
+   "sid": "s3",
+   "e": 15.09,
+   "key": false
+  },
+  {
+   "w": "things",
+   "s": 15.115,
+   "sid": "s3",
+   "e": 15.469,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "became",
+   "s": 15.469,
+   "sid": "s3",
+   "e": 15.869,
+   "key": false
+  },
+  {
+   "w": "even",
+   "s": 15.869,
+   "sid": "s3",
+   "e": 16.109,
+   "key": false
+  },
+  {
+   "w": "stranger",
+   "s": 16.109,
+   "sid": "s3",
+   "e": 16.669,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "when",
+   "s": 16.669,
+   "sid": "s3",
+   "e": 16.909,
+   "key": false
+  },
+  {
+   "w": "eleven-year-old",
+   "s": 16.909,
+   "sid": "s3",
+   "e": 17.789,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "Janet",
+   "s": 17.789,
+   "sid": "s3",
+   "e": 18.165,
+   "key": false
+  },
+  {
+   "w": "began",
+   "s": 18.31,
+   "sid": "s3",
+   "e": 18.669,
+   "key": false
+  },
+  {
+   "w": "speaking",
+   "s": 18.669,
+   "sid": "s3",
+   "e": 19.069,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "in",
+   "s": 19.069,
+   "sid": "s3",
+   "e": 19.229,
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 19.229,
+   "sid": "s3",
+   "e": 19.389,
+   "key": false
+  },
+  {
+   "w": "deep,",
+   "s": 19.389,
+   "sid": "s3",
+   "e": 19.675,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "raspy",
+   "s": 19.949,
+   "sid": "s3",
+   "e": 20.669,
+   "key": true
+  },
+  {
+   "w": "voice",
+   "s": 20.669,
+   "sid": "s3",
+   "e": 20.989,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "of",
+   "s": 20.989,
+   "sid": "s3",
+   "e": 21.149,
+   "key": false
+  },
+  {
+   "w": "an",
+   "s": 21.149,
+   "sid": "s3",
+   "e": 21.31,
+   "key": false
+  },
+  {
+   "w": "elderly",
+   "s": 21.335,
+   "sid": "s3",
+   "e": 21.789,
+   "key": true
+  },
+  {
+   "w": "man.",
+   "s": 21.789,
+   "sid": "s3",
+   "e": 22.035,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "The",
+   "s": 22.6,
+   "sid": "s4",
+   "e": 22.68,
+   "key": false
+  },
+  {
+   "w": "voice",
+   "s": 22.673,
+   "sid": "s4",
+   "e": 23.073,
+   "key": false
+  },
+  {
+   "w": "claimed",
+   "s": 23.073,
+   "sid": "s4",
+   "e": 23.313,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "to",
+   "s": 23.313,
+   "sid": "s4",
+   "e": 23.473,
+   "key": false
+  },
+  {
+   "w": "belong",
+   "s": 23.473,
+   "sid": "s4",
+   "e": 23.793,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "to",
+   "s": 23.793,
+   "sid": "s4",
+   "e": 23.953,
+   "key": false
+  },
+  {
+   "w": "a",
+   "s": 23.953,
+   "sid": "s4",
+   "e": 24.113,
+   "key": false
+  },
+  {
+   "w": "man",
+   "s": 24.113,
+   "sid": "s4",
+   "e": 24.353,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "who",
+   "s": 24.353,
+   "sid": "s4",
+   "e": 24.45,
+   "key": false
+  },
+  {
+   "w": "had",
+   "s": 24.505,
+   "sid": "s4",
+   "e": 24.705,
+   "key": false
+  },
+  {
+   "w": "previously",
+   "s": 24.745,
+   "sid": "s4",
+   "e": 25.313,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "lived",
+   "s": 25.313,
+   "sid": "s4",
+   "e": 25.633,
+   "key": true
+  },
+  {
+   "w": "in",
+   "s": 25.633,
+   "sid": "s4",
+   "e": 25.713,
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 25.713,
+   "sid": "s4",
+   "e": 25.873,
+   "key": false
+  },
+  {
+   "w": "house.",
+   "s": 25.873,
+   "sid": "s4",
+   "e": 26.305,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "Investigators",
+   "s": 26.67,
+   "sid": "s5",
+   "e": 27.472,
+   "key": false
+  },
+  {
+   "w": "recorded",
+   "s": 27.472,
+   "sid": "s5",
+   "e": 28.032,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "hours",
+   "s": 28.032,
+   "sid": "s5",
+   "e": 28.432,
+   "key": true
+  },
+  {
+   "w": "of",
+   "s": 28.432,
+   "sid": "s5",
+   "e": 28.592,
+   "key": false
+  },
+  {
+   "w": "these",
+   "s": 28.592,
+   "sid": "s5",
+   "e": 28.87,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "unusual",
+   "s": 28.915,
+   "sid": "s5",
+   "e": 29.472,
+   "key": false
+  },
+  {
+   "w": "events.",
+   "s": 29.472,
+   "sid": "s5",
+   "e": 29.965,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "Janet",
+   "s": 30.505,
+   "sid": "s6",
+   "e": 30.972,
+   "key": false
+  },
+  {
+   "w": "eventually",
+   "s": 30.972,
+   "sid": "s6",
+   "e": 31.452,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "admitted",
+   "s": 31.452,
+   "sid": "s6",
+   "e": 31.932,
+   "key": true
+  },
+  {
+   "w": "that",
+   "s": 31.932,
+   "sid": "s6",
+   "e": 32.172,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "some",
+   "s": 32.172,
+   "sid": "s6",
+   "e": 32.412,
+   "key": false
+  },
+  {
+   "w": "incidents",
+   "s": 32.412,
+   "sid": "s6",
+   "e": 32.892,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "were",
+   "s": 32.892,
+   "sid": "s6",
+   "e": 33.052,
+   "key": false
+  },
+  {
+   "w": "faked.",
+   "s": 33.052,
+   "sid": "s6",
+   "e": 33.395,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "But",
+   "s": 33.995,
+   "sid": "s7",
+   "e": 34.155,
+   "key": false
+  },
+  {
+   "w": "believers",
+   "s": 34.155,
+   "sid": "s7",
+   "e": 34.715,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "and",
+   "s": 34.715,
+   "sid": "s7",
+   "e": 34.875,
+   "key": false
+  },
+  {
+   "w": "skeptics",
+   "s": 34.875,
+   "sid": "s7",
+   "e": 35.465,
+   "key": true,
+   "brk": true
+  },
+  {
+   "w": "still",
+   "s": 35.495,
+   "sid": "s7",
+   "e": 35.755,
+   "key": false
+  },
+  {
+   "w": "disagree",
+   "s": 35.755,
+   "sid": "s7",
+   "e": 36.315,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "about",
+   "s": 36.315,
+   "sid": "s7",
+   "e": 36.555,
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 36.555,
+   "sid": "s7",
+   "e": 36.715,
+   "key": false
+  },
+  {
+   "w": "rest",
+   "s": 36.715,
+   "sid": "s7",
+   "e": 36.955,
+   "key": false,
+   "brk": true
+  },
+  {
+   "w": "of",
+   "s": 36.955,
+   "sid": "s7",
+   "e": 37.035,
+   "key": false
+  },
+  {
+   "w": "the",
+   "s": 37.035,
+   "sid": "s7",
+   "e": 37.195,
+   "key": false
+  },
+  {
+   "w": "recordings.",
+   "s": 37.195,
+   "sid": "s7",
+   "e": 37.88,
+   "key": true,
+   "brk": true
+  }
+ ],
+ "sentences": [
+  {
+   "id": "s1",
+   "s": 0.31,
+   "e": 7.615
+  },
+  {
+   "id": "s2",
+   "s": 8.085,
+   "e": 14.215
+  },
+  {
+   "id": "s3",
+   "s": 14.99,
+   "e": 22.035
+  },
+  {
+   "id": "s4",
+   "s": 22.6,
+   "e": 26.305
+  },
+  {
+   "id": "s5",
+   "s": 26.67,
+   "e": 29.965
+  },
+  {
+   "id": "s6",
+   "s": 30.505,
+   "e": 33.395
+  },
+  {
+   "id": "s7",
+   "s": 33.995,
+   "e": 37.88
+  }
+ ]
+}

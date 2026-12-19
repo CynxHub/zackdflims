@@ -1,0 +1,76 @@
+{
+  "title": "The Girl Who Spoke With a Dead Man's Voice",
+  "note": "text = what the captions show; say = what the voice reads (numbers spelled out). pause = seconds of silence after the sentence; speed = Kokoro speaking rate for that line (slower = heavier). captions = the same words split into 2-4 word caption groups with ' / '.",
+  "sentences": [
+    {
+      "id": "s1",
+      "text": "In 1977, an ordinary family in London reported something that would become one of the world's most famous ghost stories.",
+      "say": "In nineteen seventy-seven, an ordinary family in London reported something that would become one of the world's most famous ghost stories.",
+      "speed": 1.06,
+      "pause": 0.42,
+      "captions": "In 1977, / an ordinary family / in London / reported something / that would become / one of the world's / most famous / ghost stories."
+    },
+    {
+      "id": "s2",
+      "text": "Furniture supposedly moved on its own, strange knocking came from the walls, and even police became involved.",
+      "speed": 1.04,
+      "pause": 0.62,
+      "captions": "Furniture supposedly / moved on its own, / strange knocking / came from the walls, / and even police / became involved."
+    },
+    {
+      "id": "s3",
+      "text": "But things became even stranger when eleven-year-old Janet began speaking in the deep, raspy voice of an elderly man.",
+      "speed": 0.98,
+      "pause": 0.5,
+      "captions": "But things / became even stranger / when eleven-year-old / Janet began speaking / in the deep, / raspy voice / of an elderly man."
+    },
+    {
+      "id": "s4",
+      "text": "The voice claimed to belong to a man who had previously lived in the house.",
+      "speed": 0.96,
+      "pause": 0.34,
+      "captions": "The voice claimed / to belong / to a man / who had previously / lived in the house."
+    },
+    {
+      "id": "s5",
+      "text": "Investigators recorded hours of these unusual events.",
+      "speed": 1.0,
+      "pause": 0.5,
+      "captions": "Investigators recorded / hours of these / unusual events."
+    },
+    {
+      "id": "s6",
+      "text": "Janet eventually admitted that some incidents were faked.",
+      "speed": 0.98,
+      "pause": 0.4,
+      "captions": "Janet eventually / admitted that / some incidents / were faked."
+    },
+    {
+      "id": "s7",
+      "text": "But believers and skeptics still disagree about the rest of the recordings.",
+      "speed": 0.93,
+      "pause": 0.0,
+      "captions": "But believers / and skeptics / still disagree / about the rest / of the recordings."
+    }
+  ],
+  "keywords": [
+    "1977",
+    "ghost",
+    "furniture",
+    "knocking",
+    "police",
+    "stranger",
+    "eleven-year-old",
+    "deep",
+    "raspy",
+    "elderly",
+    "claimed",
+    "lived",
+    "hours",
+    "admitted",
+    "faked",
+    "believers",
+    "skeptics",
+    "recordings"
+  ]
+}

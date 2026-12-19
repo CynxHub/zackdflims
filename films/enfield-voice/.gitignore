@@ -1,0 +1,8 @@
+node_modules/
+out/part*.mp4
+out/silent.mp4
+out/*.png
+audio/mix.wav
+audio/bed.wav
+audio/narration.wav
+__pycache__/

@@ -1,0 +1,21 @@
+{
+  "name": "enfield-voice",
+  "private": true,
+  "type": "module",
+  "description": "The Girl Who Spoke With a Dead Man's Voice: a 40 s procedural 3D documentary short (three.js), with narration, word-synced captions, sound design and MP4 export.",
+  "scripts": {
+    "serve": "node tools/serve.mjs",
+    "voice": "kit_py=../../kit/.venv/bin/python; $kit_py tools/voice_kokoro.py && $kit_py tools/align.py",
+    "voice:elevenlabs": "../../kit/.venv/bin/python tools/voice_elevenlabs.py",
+    "align": "../../kit/.venv/bin/python tools/align.py",
+    "characters": "node tools/build_characters.mjs",
+    "sound": "../../kit/.venv/bin/python tools/sound.py",
+    "stills": "node tools/render.mjs stills",
+    "render": "node tools/render.mjs video"
+  },
+  "dependencies": {
+    "meshoptimizer": "0.22.0",
+    "mp4-muxer": "5.2.2",
+    "three": "0.170.0"
+  }
+}
